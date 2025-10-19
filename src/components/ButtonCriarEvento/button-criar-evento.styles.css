@@ -1,0 +1,18 @@
+.button-criar-evento {
+  font-weight: 600;
+  font-size: 16px;
+  background-color: #17d9b1;
+  border-radius: 8px;
+  padding: 8px 16px;
+  color: #212121;
+  border: none;
+}
+.button-criar-evento:hover {
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+.div-button-criar-evento {
+  display: flex;
+  justify-content: center;
+}
